@@ -13,6 +13,7 @@
          background: linear-gradient(#fff, #c8f0e8); }
   main { max-width: 560px; margin: auto; }
   h1 { margin: 0 0 8px; text-align: center; color: #609; font-size: clamp(30px, 8vw, 44px); line-height: 1.2; }
+  @media (min-width: 640px) { h1 { white-space: nowrap; margin: 0 -20px 8px; } }
   .sub { text-align: center; margin: 0 0 28px; color: #444; }
   .card { display: flex; justify-content: space-between; align-items: center; gap: 12px;
           min-height: 74px; background: #fff; border: 1px solid #d5d5d5;
@@ -38,7 +39,10 @@
 
   // Kursus yang SUDAH di-upload. Tulis nama foldernya, contoh:
   // const ready = ["m0/id", "m0/th", "m1/id"];
-  const ready = [];
+  const ready = [
+    "m0/th", "m0/id", "m0/br", "m0/my", "m0/sg", "m0/ph", "m0/vn", "m0/mm", "m0/la", "m0/tl", "m0/kh",
+    "m1/th", "m1/id", "m1/br", "m1/my", "m1/sg", "m1/ph", "m1/vn", "m1/mm", "m1/la", "m1/tl", "m1/kh"
+  ];
 
   // ===== SAMPAI SINI =====
 
